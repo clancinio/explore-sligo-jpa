@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Benbulben Mountain Walk",
+    "description": "Explore the iconic Benbulben landscape.",
+    "price": 45.00,
+    "duration": 180,
+    "region": "NORTH_SLIGO",
+    "difficulty": "MEDIUM",
+    "packageCode": "SLIGO"
+  },
+  {
+    "title": "Carrowmore Megalithic Cemetery",
+    "description": "Discover one of Ireland's oldest prehistoric sites.",
+    "price": 30.00,
+    "duration": 120,
+    "region": "SLIGO_TOWN",
+    "difficulty": "EASY",
+    "packageCode": "SLIGO"
+  },
+  {
+    "title": "Atlantic Coastal Experience",
+    "description": "Discover the beautiful Atlantic coastline.",
+    "price": 60.00,
+    "duration": 240,
+    "region": "WEST_SLIGO",
+    "difficulty": "EASY",
+    "packageCode": "WILDATL"
+  }
+]
